@@ -8,7 +8,7 @@ permalink: /support/
 
 
 
-Need help? Email us at **whiskerslogsupport@gmail.com**. We reply within \[2 business days\]. To help us fix a problem faster, tell us your phone model, Android or iOS version, the app version (Settings > About) and what happened. Screenshots help. Please do not send photos or documents you do not want us to see.
+Need help? Email us at **whiskerslogsupport@gmail.com**. We reply within \[5 business days\]. To help us fix a problem faster, tell us your phone model, Android or iOS version, the app version (Settings > About) and what happened. Screenshots help. Please do not send photos or documents you do not want us to see.
 
 ### Getting started
 
@@ -64,9 +64,9 @@ Need help? Email us at **whiskerslogsupport@gmail.com**. We reply within \[2 bus
 
 **Is WhiskerLog a vet?** No. It keeps records and reminders only. Always ask a qualified vet for medical advice, and contact one immediately in an emergency.
 
-**What do you do with my information?** Please read our Privacy Policy \[link\] and Terms & Conditions \[link\].
+**What do you do with my information?** Please read our Privacy Policy and Terms & Conditions \[https://anujapandey0-bit.github.io/whiskerslog-legal/legal/ \].
 
-**Privacy or grievance contact:** \[Grievance Officer name\], \[email address\].
+**Privacy or grievance contact:** \[Anuja Pandey\], \[whiskerslogsupport@gmail.com\].
 
 ---
 
