@@ -36,11 +36,11 @@ Need help? Email us at **whiskerslogsupport@gmail.com**. We reply within \[5 bus
 
 **I lost or reset my phone. How do I get my pets back?** Install WhiskerLog on the new phone, sign in with the same account and tap “Restore” when the app finds your backup. If backup was never on and you have no backup file, we cannot recover your data, because we never receive it.
 
-**How do I move from Android to iPhone, or the reverse?** Backups made through Google Drive and iCloud do not restore across platforms. On the old phone go to Settings > Export backup and save the file somewhere you can reach it (for example, send it to yourself). On the new phone, install WhiskerLog, sign in and use Settings > Import backup. Your account follows you.
+**How do I move from Android to iPhone, or the reverse?** Backups made through Google Drive and iCloud do not restore across platforms. On the old phone go to Settings > Export backup and save the file somewhere you can reach it (for example, send it to yourself using whatsApp or email attachment). On the new phone, install WhiskerLog, sign in and use Settings > Import backup. Your account follows you.
 
 **How do I delete my data from this phone?** Go to Settings > Delete all data. This removes pet data from this phone only and cannot be undone. It does not delete your account or your cloud backup.
 
-**How do I delete my account?** Go to Settings > Delete account, or visit \[account deletion page URL\]. You can also choose to delete your cloud backup and phone data at the same time.
+**How do I delete my account?** Go to Settings > Delete account, or visit account deletion section below. You can also choose to delete your cloud backup and phone data at the same time.
 
 **I deleted my account and signed up again. Why is there no new free year?** The free first year starts the first time an email address or a Google account is used, and we keep a scrambled record of that after deletion so the free year is not given twice. Details are in our Privacy Policy.
 
@@ -64,9 +64,9 @@ Need help? Email us at **whiskerslogsupport@gmail.com**. We reply within \[5 bus
 
 **Is WhiskerLog a vet?** No. It keeps records and reminders only. Always ask a qualified vet for medical advice, and contact one immediately in an emergency.
 
-**What do you do with my information?** Please read our Privacy Policy and Terms & Conditions \[https://anujapandey0-bit.github.io/whiskerslog-legal/legal/ \].
+**What do you do with my information?** Please read our Privacy Policy and Terms & Conditions https://anujapandey0-bit.github.io/whiskerslog-legal/legal/.
 
-**Privacy or grievance contact:** \[Anuja Pandey\], \[whiskerslogsupport@gmail.com\].
+**Privacy or grievance contact:** Anuja Pandey, whiskerslogsupport@gmail.com.
 
 ---
 
