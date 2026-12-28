@@ -10,11 +10,11 @@ Jump to: [Privacy Policy](#part-1-privacy-policy) | [Terms and Conditions](#part
 
 # Part 1: Privacy Policy
 
-**Effective date:** \[DD Month YYYY\]  |  **Version:** 1.0
+**Effective date:** **Day of your account activation**  |  **Version:** 1.0
 
 ### 1. Who we are
 
-WhiskerLog ("WhiskerLog", "we", "us") is a mobile app that helps pet owners keep health and care records for their pets. It is operated by \[Legal name of individual or company\], \[address, City, State, PIN code\], India. For the purposes of the Digital Personal Data Protection Act, 2023 ("DPDP Act"), we act as the Data Fiduciary for the personal data described in this policy.
+WhiskerLog ("WhiskerLog", "we", "us") is a mobile app that helps pet owners keep health and care records for their pets. It is operated by Anuja Pandey, India. For the purposes of the Digital Personal Data Protection Act, 2023 ("DPDP Act"), we act as the Data Fiduciary for the personal data described in this policy.
 
 ### 2. Summary
 
@@ -123,15 +123,14 @@ If we make material changes, the app will ask you to review and accept the new v
 
 ### 14. Contact and Grievance Officer
 
-Name: \[Grievance Officer name\]\
-Email: \[email address\]\
-Address: \[postal address\]
+Name: Anuja Pandey
+Email: whiskerslogsupport@gmail.com
 
 ---
 
 # Part 2: Terms and Conditions
 
-**Effective date:** \[DD Month YYYY\]  |  **Version:** 1.0
+**Effective date:** **Day of your account activation**  |  **Version:** 1.0
 
 ### 1. Acceptance and eligibility
 
@@ -211,6 +210,4 @@ These terms are governed by the laws of India. The courts at \[Bengaluru, Karnat
 
 ### 17. Contact
 
-Support: whiskerslogsupport@gmail.com\
-Grievance Officer: \[name and email\]\
-Address: \[postal address\]
+Support: whiskerslogsupport@gmail.com
